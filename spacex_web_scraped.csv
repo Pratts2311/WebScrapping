@@ -1,0 +1,8 @@
+Flight No.,Date andtime (UTC),"Version,Booster[b]",Launch site,Payload[c],Payload mass,Orbit,Customer,Launchoutcome,Boosterlanding,1,2,3,4,5,6,7,Payload,Launch outcome,Version Booster,Booster landing,Date,Time
+1,,,F9 v1.0[7]B0003.1[8],,Dragon Spacecraft Qualification Unit,,LEO,,,,,,,,,,"CCAFS,SLC-40",SpaceX,Success,Failure[9][10](parachute),4,June
+2,,,F9 v1.0[7]B0004.1[8],,Dragondemo flight C1(Dragon C101),,LEO(ISS),,,,,,,,,,"CCAFS,SLC-40",NASA(COTS)NRO,Success[9],Failure[9][14](parachute),8,December
+3,,,F9 v1.0[7]B0005.1[8],,Dragondemo flight C2+[18](Dragon C102),"525 kg (1,157 lb)[19]",LEO(ISS),,,,,,,,,,"CCAFS,SLC-40",NASA(COTS),Success[20],No attempt,22,May
+4,,,F9 v1.0[7]B0006.1[8],,SpaceX CRS-1[22](Dragon C103),"4,700 kg (10,400 lb)",LEO(ISS),,,,,,,,,,"CCAFS,SLC-40",NASA(CRS),Success,No attempt,8,October
+5,,,F9 v1.0[7]B0007.1[8],,SpaceX CRS-2[22](Dragon C104),"4,877 kg (10,752 lb)",LEO(ISS),,,,,,,,,,"CCAFS,SLC-40",NASA(CRS),Success,No attempt,1,March
+6,,,F9 v1.1[7]B1003[8],,CASSIOPE[22][31],"500 kg (1,100 lb)",Polar orbitLEO,,,,,,,,,,"VAFB,SLC-4E",MDA,Success[30],Uncontrolled(ocean)[d],29,September
+7,,,F9 v1.1B1004,,SES-8[22][35][36],"3,170 kg (6,990 lb)",GTO,,,,,,,,,,"CCAFS,SLC-40",SES,Success[37],No attempt[38],3,December
